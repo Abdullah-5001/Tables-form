@@ -6,27 +6,38 @@
   <title>Tables and Forms</title>
 </head>
 <body>
-  <h1>List, Tables and forms</h1>
-  <ul>
-  <li>Bread</li>
-  <li>Oil</li>
-  <li>Soap</li>
-  </ul>
-  <ol>
- <li>CPU</li>
- <li>TPU</li>
- <li>GPU</li>
-<li>ALU</li>
-<li>NPU</li>
-</ol>
+  <div class="container">
+          <div class="list">
+          <h1>List, Tables and forms</h1>
+          <div class="ul_list">
+          <ul>
+              <li>Bread</li>
+              <li>Oil</li>
+              <li>Soap</li>
+          </ul>
+          </div>
+          <div class="ol_list">
+            <ol>
+                <li>CPU</li>
+                <li>TPU</li>
+                <li>GPU</li>
+                <li>ALU</li>
+                <li>NPU</li>
+            </ol>
+        </div>
+        </div>
+        <div class="tables">
 <h2>Tables</h2>
 <table border="1" style="margin: 3px;">
+  <div class="table_head">
   <thead style="padding:10px;"><tr>
     <th>Sr#</th>
     <th>Name</th>
     <th>Population (Millions)</th>
   </tr>
 </thead>
+</div>
+<div class="t_body">
 <tbody>
   <tr>
     <td>1</td>
@@ -44,6 +55,8 @@
     <td>5</td>
   </tr>
 </tbody>
+</div>
+<div class="t_foot">
 <tfoot>
   <tr>
     <td></td>
@@ -51,29 +64,90 @@
     <td>10</td>
   </tr>
 </tfoot>
+</div>
 </table>
+</div>
+<div class="form">
 <h3>Form</h3>
-<form action="">
-  <input type="datetime-local" name="" id=""placeholder>
-  <input type="color" name="" id="">
-  <input type="checkbox" name="" id="">
-  <input type="radio" name="" id="">
-  <input type="file" name="" id="">
-  <input type="email" name="" id="">
-  <input type="date" name="" id="">
-  <input type="image" src="" alt="">
-  <input type="month" name="" id=""><br>
-  <input type="number" name="" id="">
-  <input type="password" name="" id="">
-  <input type="range" name="" id="">
-  <input type="text" name="" id="">
-  <input type="reset" value="Reset">
-  <input type="search" name="" id="">
-  <input type="url" name="" id=""><br>
-  <input type="submit" value="Submit">
-  <input type="time" name="" id="">
-  <input type="week" name="" id="">
-  input:
+<form action="form.html" method="post">
+  <div class="datetime-local">
+    <label for="date"></label>
+  <input type="datetime-local" name="date" id="">
+  </div>
+   <div class="color">
+    <label for="color"></label>
+  <input type="color" name="color" id="">
+  </div>
+   <div class="checkbox">
+    <label for="checkbox"></label>
+  <input type="checkbox" name="checkbox" id="">
+  </div>
+   <div class="radio">
+    <label for="radio"></label>
+  <input type="radio" name="radio" id="">
+  </div>
+   <div class="file">
+    <label for="file"></label>
+  <input type="file" name="file" id="">
+  </div>
+   <div class="email">
+    <label for="email"></label>
+  <input type="email" name="email" id="">
+  </div>
+   <div class="date">
+    <label for="date"></label>
+  <input type="date" name="date" id="">
+  </div>
+   <div class="image">
+    <label for="image"></label>
+  <input type="image" name="image" id="">
+  </div>
+   <div class="month">
+    <label for="month"></label>
+  <input type="month" name="month" id="">
+  </div>
+   <div class="number">
+    <label for="number"></label>
+  <input type="number" name="number" id="">
+  </div>
+   <div class="password">
+    <label for="password"></label>
+  <input type="password" name="password" id="">
+  </div>
+   <div class="range">
+    <label for="range"></label>
+  <input type="range" name="range" id="">
+  </div>
+   <div class="text">
+    <label for="text"></label>
+  <input type="text" name="text" id="">
+  </div>
+   <div class="reset">
+    <label for="reset"></label>
+  <input type="reset" name="reset" id="">
+  </div>
+   <div class="search">
+    <label for="search"></label>
+  <input type="search" name="search" id="">
+  </div>
+   <div class="url">
+    <label for="url"></label>
+  <input type="url" name="url" id="">
+  </div>
+   <div class="submit">
+    <label for="submit"></label>
+  <input type="submit" name="submit" id="">
+  </div>
+  <div class="time">
+    <label for="time"></label>
+  <input type="time" name="time" id="">
+  </div>
+   <div class="week">
+    <label for="week"></label>
+  <input type="week" name="week" id="">
+  </div>
 </form>
+</div>
+</div>
 </body>
 </html>
